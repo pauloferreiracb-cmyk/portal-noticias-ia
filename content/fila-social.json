@@ -2134,5 +2134,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-10-15T15:57:35.143Z"
+  },
+  {
+    "slug": "anthropic-divulga-suposta-prova-de-ia-que-refuta-problema-matematico-em-aberto-h",
+    "titulo": "Anthropic divulga suposta prova de IA que refuta problema matemático em aberto há décadas",
+    "resumo": "Claude, modelo de IA da Anthropic, teria produzido uma demonstração que contraria o chamado 'problema do subespaço invariante', um dos enigmas clássicos da análise funcional. A comunidade matemática ainda precisa validar o resultado.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/anthropic-divulga-suposta-prova-de-ia-que-refuta-problema-matematico-em-aberto-h/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/anthropic-divulga-suposta-prova-de-ia-que-refuta-problema-matematico-em-aberto-h/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/anthropic-divulga-suposta-prova-de-ia-que-refuta-problema-matematico-em-aberto-h/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-03T14:07:05.846Z"
+  },
+  {
+    "slug": "chips-da-nvidia-teriam-ajudado-a-treinar-ia-de-satelite-chines-usado-pelo-ira-co",
+    "titulo": "Chips da Nvidia teriam ajudado a treinar IA de satélite chinês usado pelo Irã contra os EUA, diz reportagem",
+    "resumo": "Investigação aponta que tecnologia da Nvidia embarcada em satélite chinês pode ter sido utilizada pelo Irã em ataque contra alvos americanos, reacendendo debate sobre controle de exportação de semicondutores.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/chips-da-nvidia-teriam-ajudado-a-treinar-ia-de-satelite-chines-usado-pelo-ira-co/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/chips-da-nvidia-teriam-ajudado-a-treinar-ia-de-satelite-chines-usado-pelo-ira-co/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/chips-da-nvidia-teriam-ajudado-a-treinar-ia-de-satelite-chines-usado-pelo-ira-co/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-03T14:07:05.976Z"
+  },
+  {
+    "slug": "claude-e-apontado-como-ferramenta-em-suposto-esquema-de-roubo-de-codigo-fonte-de",
+    "titulo": "Claude é apontado como ferramenta em suposto esquema de roubo de código-fonte de startup dinamarquesa",
+    "resumo": "Reportagem da Bloomberg revela que o assistente de IA da Anthropic teria sido usado por um funcionário para ajudar a extrair e reorganizar código proprietário de uma startup antes de deixar a empresa.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/claude-e-apontado-como-ferramenta-em-suposto-esquema-de-roubo-de-codigo-fonte-de/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/claude-e-apontado-como-ferramenta-em-suposto-esquema-de-roubo-de-codigo-fonte-de/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/claude-e-apontado-como-ferramenta-em-suposto-esquema-de-roubo-de-codigo-fonte-de/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-03T14:07:06.087Z"
   }
 ]
