@@ -2170,5 +2170,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-03T14:07:06.087Z"
+  },
+  {
+    "slug": "bitcoin-cai-abaixo-de-us-50-mil-com-temor-de-que-ia-quebre-sua-criptografia",
+    "titulo": "Bitcoin cai abaixo de US$ 50 mil com temor de que IA quebre sua criptografia",
+    "resumo": "Receio de que avanços em inteligência artificial e computação quântica possam comprometer a segurança do Bitcoin derruba o preço da criptomoeda.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/bitcoin-cai-abaixo-de-us-50-mil-com-temor-de-que-ia-quebre-sua-criptografia/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/bitcoin-cai-abaixo-de-us-50-mil-com-temor-de-que-ia-quebre-sua-criptografia/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/bitcoin-cai-abaixo-de-us-50-mil-com-temor-de-que-ia-quebre-sua-criptografia/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-04T20:04:38.920Z"
+  },
+  {
+    "slug": "ia-escreve-jogo-3d-em-assembly-para-o-classico-commodore-64",
+    "titulo": "IA escreve jogo 3D em assembly para o clássico Commodore 64",
+    "resumo": "Projeto no GitHub mostra um LLM gerando código em linguagem assembly para criar um jogo de tiro em primeira pessoa rodando no hardware de 1982.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/ia-escreve-jogo-3d-em-assembly-para-o-classico-commodore-64/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/ia-escreve-jogo-3d-em-assembly-para-o-classico-commodore-64/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/ia-escreve-jogo-3d-em-assembly-para-o-classico-commodore-64/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-04T20:04:39.029Z"
+  },
+  {
+    "slug": "peregrine-propoe-subagentes-especializados-para-acelerar-buscas-feitas-por-ia",
+    "titulo": "Peregrine propõe subagentes especializados para acelerar buscas feitas por IA",
+    "resumo": "Empresa detalha arquitetura que divide tarefas de busca entre agentes especialistas, prometendo respostas mais rápidas e precisas do que modelos generalistas únicos.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/peregrine-propoe-subagentes-especializados-para-acelerar-buscas-feitas-por-ia/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/peregrine-propoe-subagentes-especializados-para-acelerar-buscas-feitas-por-ia/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/peregrine-propoe-subagentes-especializados-para-acelerar-buscas-feitas-por-ia/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-04T20:04:39.132Z"
   }
 ]
