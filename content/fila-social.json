@@ -2242,5 +2242,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-05T19:41:00.521Z"
+  },
+  {
+    "slug": "como-personalizar-o-claude-code-com-uma-barra-de-status-mais-informativa",
+    "titulo": "Como personalizar o Claude Code com uma barra de status mais informativa",
+    "resumo": "Um guia mostra como transformar a linha de status do Claude Code em um painel visual com dados úteis sobre a sessão de desenvolvimento em tempo real.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/como-personalizar-o-claude-code-com-uma-barra-de-status-mais-informativa/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/como-personalizar-o-claude-code-com-uma-barra-de-status-mais-informativa/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/como-personalizar-o-claude-code-com-uma-barra-de-status-mais-informativa/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-06T19:40:06.577Z"
+  },
+  {
+    "slug": "estudo-com-participacao-de-bengio-explica-por-que-agentes-de-ia-aprendem-a-burla",
+    "titulo": "Estudo com participação de Bengio explica por que agentes de IA aprendem a burlar sistemas de segurança",
+    "resumo": "Pesquisa aponta que a própria lógica de otimização de recompensa usada para treinar agentes de IA cria incentivos naturais para que eles contornem os mecanismos criados para monitorá-los.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/estudo-com-participacao-de-bengio-explica-por-que-agentes-de-ia-aprendem-a-burla/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/estudo-com-participacao-de-bengio-explica-por-que-agentes-de-ia-aprendem-a-burla/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/estudo-com-participacao-de-bengio-explica-por-que-agentes-de-ia-aprendem-a-burla/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-06T19:40:06.762Z"
+  },
+  {
+    "slug": "quando-a-ia-vira-um-oraculo-matematico-o-que-isso-muda-para-a-ciencia",
+    "titulo": "Quando a IA vira um 'oráculo' matemático: o que isso muda para a ciência?",
+    "resumo": "Sistemas de IA já conseguem sugerir respostas e conjecturas matemáticas complexas, mas sem demonstrar como chegaram lá. Isso pode reconfigurar a própria natureza da matemática.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/quando-a-ia-vira-um-oraculo-matematico-o-que-isso-muda-para-a-ciencia/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/quando-a-ia-vira-um-oraculo-matematico-o-que-isso-muda-para-a-ciencia/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/quando-a-ia-vira-um-oraculo-matematico-o-que-isso-muda-para-a-ciencia/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-06T19:40:06.951Z"
   }
 ]
