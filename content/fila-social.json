@@ -2278,5 +2278,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-06T19:40:06.951Z"
+  },
+  {
+    "slug": "acordo-da-nvidia-com-reguladores-de-pequim-pode-ter-acelerado-a-ia-chinesa-diz-r",
+    "titulo": "Acordo da Nvidia com reguladores de Pequim pode ter acelerado a IA chinesa, diz reportagem",
+    "resumo": "Negociações entre a Nvidia e autoridades chinesas teriam dado a laboratórios locais de IA acesso facilitado a recursos que ajudaram a reduzir a distância tecnológica em relação aos Estados Unidos.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/acordo-da-nvidia-com-reguladores-de-pequim-pode-ter-acelerado-a-ia-chinesa-diz-r/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/acordo-da-nvidia-com-reguladores-de-pequim-pode-ter-acelerado-a-ia-chinesa-diz-r/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/acordo-da-nvidia-com-reguladores-de-pequim-pode-ter-acelerado-a-ia-chinesa-diz-r/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-08T00:58:17.291Z"
+  },
+  {
+    "slug": "desenvolvedor-lanca-verre-interface-grafica-leve-em-rust-para-claude-code-codex-",
+    "titulo": "Desenvolvedor lança Verre, interface gráfica leve em Rust para Claude Code, Codex e CLIs de IA",
+    "resumo": "Projeto open source promete unificar diferentes ferramentas de linha de comando de IA em uma única interface compacta, com apenas 14MB de tamanho.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/desenvolvedor-lanca-verre-interface-grafica-leve-em-rust-para-claude-code-codex-/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/desenvolvedor-lanca-verre-interface-grafica-leve-em-rust-para-claude-code-codex-/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/desenvolvedor-lanca-verre-interface-grafica-leve-em-rust-para-claude-code-codex-/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-08T00:58:17.456Z"
+  },
+  {
+    "slug": "o-que-e-o-financiamento-circular-da-ia-e-por-que-ele-acende-alerta-de-bolha",
+    "titulo": "O que é o 'financiamento circular' da IA e por que ele acende alerta de bolha",
+    "resumo": "Investimentos cruzados entre gigantes de tecnologia e startups de IA levantam dúvidas: as receitas bilionárias do setor refletem demanda real ou um jogo de espelhos financeiro?",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/o-que-e-o-financiamento-circular-da-ia-e-por-que-ele-acende-alerta-de-bolha/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/o-que-e-o-financiamento-circular-da-ia-e-por-que-ele-acende-alerta-de-bolha/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/o-que-e-o-financiamento-circular-da-ia-e-por-que-ele-acende-alerta-de-bolha/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-08T00:58:17.619Z"
   }
 ]
