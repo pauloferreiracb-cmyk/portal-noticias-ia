@@ -2398,5 +2398,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-11T04:59:18.669Z"
+  },
+  {
+    "slug": "amd-usa-agentes-de-ia-para-converter-100-projetos-de-cuda-para-rocm",
+    "titulo": "AMD usa agentes de IA para converter 100 projetos de CUDA para ROCm",
+    "resumo": "Projeto batizado de 'Moat' automatiza a dolorosa tarefa de portar código de GPUs NVIDIA para o ecossistema AMD, usando agentes de inteligência artificial em vez de trabalho manual.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/amd-usa-agentes-de-ia-para-converter-100-projetos-de-cuda-para-rocm/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/amd-usa-agentes-de-ia-para-converter-100-projetos-de-cuda-para-rocm/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/amd-usa-agentes-de-ia-para-converter-100-projetos-de-cuda-para-rocm/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-12T04:46:03.302Z"
+  },
+  {
+    "slug": "ia-ameaca-pilares-de-seguranca-da-internet-e-dispara-corrida-por-protecao-digita",
+    "titulo": "IA ameaça pilares de segurança da internet e dispara corrida por proteção digital",
+    "resumo": "Avanço de modelos de inteligência artificial capazes de quebrar criptografia e automatizar ataques acende alerta entre especialistas em segurança digital no mundo todo.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/ia-ameaca-pilares-de-seguranca-da-internet-e-dispara-corrida-por-protecao-digita/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/ia-ameaca-pilares-de-seguranca-da-internet-e-dispara-corrida-por-protecao-digita/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/ia-ameaca-pilares-de-seguranca-da-internet-e-dispara-corrida-por-protecao-digita/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-12T04:46:03.394Z"
+  },
+  {
+    "slug": "projeto-open-source-mapeia-a-historia-da-inteligencia-artificial-desde-1700",
+    "titulo": "Projeto open source mapeia a história da inteligência artificial desde 1700",
+    "resumo": "Iniciativa independente reúne em uma linha do tempo colaborativa marcos da IA que vão de ideias do século XVIII até os modelos generativos atuais.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/projeto-open-source-mapeia-a-historia-da-inteligencia-artificial-desde-1700/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/projeto-open-source-mapeia-a-historia-da-inteligencia-artificial-desde-1700/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/projeto-open-source-mapeia-a-historia-da-inteligencia-artificial-desde-1700/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-12T04:46:03.472Z"
   }
 ]
