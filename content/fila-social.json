@@ -2434,5 +2434,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-12T04:46:03.472Z"
+  },
+  {
+    "slug": "empresa-de-ia-identifica-codigo-de-origem-chinesa-em-softwares-militares-dos-eua",
+    "titulo": "Empresa de IA identifica código de origem chinesa em softwares militares dos EUA aprovados em testes de segurança",
+    "resumo": "Descoberta levanta alerta sobre dependências de código em sistemas usados pelas Forças Armadas americanas, levando a Força Aérea a restringir o uso de uma plataforma interna.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/empresa-de-ia-identifica-codigo-de-origem-chinesa-em-softwares-militares-dos-eua/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/empresa-de-ia-identifica-codigo-de-origem-chinesa-em-softwares-militares-dos-eua/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/empresa-de-ia-identifica-codigo-de-origem-chinesa-em-softwares-militares-dos-eua/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-13T03:31:47.984Z"
+  },
+  {
+    "slug": "o-que-e-o-efeito-ia-por-que-a-inteligencia-artificial-nunca-parece-inteligente-o",
+    "titulo": "O que é o 'Efeito IA': por que a inteligência artificial nunca parece 'inteligente o suficiente'",
+    "resumo": "Um verbete da Wikipédia voltou a viralizar no Hacker News ao explicar por que, toda vez que a IA resolve um problema, alguém diz que 'isso não é inteligência de verdade'.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/o-que-e-o-efeito-ia-por-que-a-inteligencia-artificial-nunca-parece-inteligente-o/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/o-que-e-o-efeito-ia-por-que-a-inteligencia-artificial-nunca-parece-inteligente-o/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/o-que-e-o-efeito-ia-por-que-a-inteligencia-artificial-nunca-parece-inteligente-o/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-13T03:31:48.105Z"
+  },
+  {
+    "slug": "plugin-superpowers-pode-estar-atrapalhando-nao-ajudando-agentes-de-ia-para-progr",
+    "titulo": "Plugin 'Superpowers' pode estar atrapalhando, não ajudando, agentes de IA para programação",
+    "resumo": "Análise aponta que a ferramenta, criada para turbinar assistentes de código baseados em IA, pode na prática piorar a qualidade das respostas e aumentar erros.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/plugin-superpowers-pode-estar-atrapalhando-nao-ajudando-agentes-de-ia-para-progr/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/plugin-superpowers-pode-estar-atrapalhando-nao-ajudando-agentes-de-ia-para-progr/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/plugin-superpowers-pode-estar-atrapalhando-nao-ajudando-agentes-de-ia-para-progr/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-13T03:31:48.217Z"
   }
 ]
