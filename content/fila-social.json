@@ -2578,5 +2578,29 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-16T05:24:02.132Z"
+  },
+  {
+    "slug": "google-apresenta-novos-modelos-gemini-live-1-e-gemini-live-duplex-1-para-convers",
+    "titulo": "Google apresenta novos modelos Gemini Live 1 e Gemini Live Duplex 1 para conversas por voz mais naturais",
+    "resumo": "Novos modelos prometem deixar as interações por voz com o Gemini mais fluidas, com respostas em tempo real e capacidade de conversação bidirecional ao estilo do antigo Google Duplex.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/google-apresenta-novos-modelos-gemini-live-1-e-gemini-live-duplex-1-para-convers/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/google-apresenta-novos-modelos-gemini-live-1-e-gemini-live-duplex-1-para-convers/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/google-apresenta-novos-modelos-gemini-live-1-e-gemini-live-duplex-1-para-convers/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-16T20:35:16.368Z"
+  },
+  {
+    "slug": "hubspot-detalha-estrategia-em-camadas-para-proteger-agentes-de-ia",
+    "titulo": "HubSpot detalha estratégia em camadas para proteger agentes de IA",
+    "resumo": "Equipe de engenharia da HubSpot descreve uma abordagem de segurança dividida em camadas para controlar o que agentes de IA podem ou não fazer dentro de sistemas corporativos.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/hubspot-detalha-estrategia-em-camadas-para-proteger-agentes-de-ia/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/hubspot-detalha-estrategia-em-camadas-para-proteger-agentes-de-ia/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/hubspot-detalha-estrategia-em-camadas-para-proteger-agentes-de-ia/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-16T20:35:16.495Z"
   }
 ]
