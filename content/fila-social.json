@@ -2542,5 +2542,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-15T09:07:34.156Z"
+  },
+  {
+    "slug": "ferramentas-de-ataque-com-ia-estao-expondo-a-divida-tecnica-acumulada-por-empres",
+    "titulo": "Ferramentas de ataque com IA estão expondo a 'dívida técnica' acumulada por empresas",
+    "resumo": "Sistemas automatizados de ataque, turbinados por inteligência artificial, estão varrendo redes corporativas em busca de falhas antigas e negligenciadas — e cobrando a conta por anos de remendos mal resolvidos.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/ferramentas-de-ataque-com-ia-estao-expondo-a-divida-tecnica-acumulada-por-empres/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/ferramentas-de-ataque-com-ia-estao-expondo-a-divida-tecnica-acumulada-por-empres/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/ferramentas-de-ataque-com-ia-estao-expondo-a-divida-tecnica-acumulada-por-empres/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-16T05:24:01.960Z"
+  },
+  {
+    "slug": "voyage-ai-apresenta-metodo-de-compressao-sem-perdas-muito-mais-rapido-usando-llm",
+    "titulo": "Voyage AI apresenta método de compressão sem perdas muito mais rápido usando LLMs",
+    "resumo": "Pesquisadores da Voyage AI dizem ter encontrado uma forma de usar modelos de linguagem para compressão de dados sem perdas com ganhos expressivos de velocidade, um dos principais obstáculos dessa abordagem até hoje.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/voyage-ai-apresenta-metodo-de-compressao-sem-perdas-muito-mais-rapido-usando-llm/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/voyage-ai-apresenta-metodo-de-compressao-sem-perdas-muito-mais-rapido-usando-llm/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/voyage-ai-apresenta-metodo-de-compressao-sem-perdas-muito-mais-rapido-usando-llm/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-16T05:24:02.054Z"
+  },
+  {
+    "slug": "wikimedia-revela-que-custos-com-infraestrutura-triplicaram-e-culpa-bots-de-ia",
+    "titulo": "Wikimedia revela que custos com infraestrutura triplicaram e culpa bots de IA",
+    "resumo": "Fundação por trás da Wikipédia diz que tráfego automatizado de empresas de inteligência artificial está pressionando seus servidores e encarecendo a operação do site.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/wikimedia-revela-que-custos-com-infraestrutura-triplicaram-e-culpa-bots-de-ia/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/wikimedia-revela-que-custos-com-infraestrutura-triplicaram-e-culpa-bots-de-ia/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/wikimedia-revela-que-custos-com-infraestrutura-triplicaram-e-culpa-bots-de-ia/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-16T05:24:02.132Z"
   }
 ]
