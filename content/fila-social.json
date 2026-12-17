@@ -2602,5 +2602,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-16T20:35:16.495Z"
+  },
+  {
+    "slug": "anthropic-publica-conjecturas-sobre-o-claude-hipoteses-que-guiam-a-pesquisa-de-s",
+    "titulo": "Anthropic publica 'Conjecturas sobre o Claude': hipóteses que guiam a pesquisa de segurança da empresa",
+    "resumo": "Nova página da Anthropic reúne conjecturas — hipóteses ainda não comprovadas — sobre o comportamento e os limites dos modelos Claude, servindo de bússola para pesquisas futuras em interpretabilidade e segurança.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/anthropic-publica-conjecturas-sobre-o-claude-hipoteses-que-guiam-a-pesquisa-de-s/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/anthropic-publica-conjecturas-sobre-o-claude-hipoteses-que-guiam-a-pesquisa-de-s/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/anthropic-publica-conjecturas-sobre-o-claude-hipoteses-que-guiam-a-pesquisa-de-s/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-17T17:27:15.714Z"
+  },
+  {
+    "slug": "empresa-tem-projeto-inteiro-no-google-cloud-suspenso-por-suposta-violacao-dos-te",
+    "titulo": "Empresa tem projeto inteiro no Google Cloud suspenso por suposta violação dos termos do Gemini",
+    "resumo": "Caso relatado no Hacker News reacende debate sobre suspensões automáticas de contas na nuvem e a falta de transparência dos provedores diante de decisões que podem paralisar negócios inteiros.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/empresa-tem-projeto-inteiro-no-google-cloud-suspenso-por-suposta-violacao-dos-te/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/empresa-tem-projeto-inteiro-no-google-cloud-suspenso-por-suposta-violacao-dos-te/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/empresa-tem-projeto-inteiro-no-google-cloud-suspenso-por-suposta-violacao-dos-te/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-17T17:27:15.892Z"
+  },
+  {
+    "slug": "loopmask-agentes-de-ia-de-ponta-descobrem-novo-metodo-para-mapear-circuitos-inte",
+    "titulo": "LoopMask: agentes de IA de ponta descobrem novo método para mapear circuitos internos de LLMs",
+    "resumo": "Projeto batizado de LoopMask usa agentes avançados de IA para encontrar algoritmos mais eficientes de 'circuit discovery', técnica central da interpretabilidade mecanicista em modelos de linguagem.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/loopmask-agentes-de-ia-de-ponta-descobrem-novo-metodo-para-mapear-circuitos-inte/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/loopmask-agentes-de-ia-de-ponta-descobrem-novo-metodo-para-mapear-circuitos-inte/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/loopmask-agentes-de-ia-de-ponta-descobrem-novo-metodo-para-mapear-circuitos-inte/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-17T17:27:16.057Z"
   }
 ]
