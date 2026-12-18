@@ -2638,5 +2638,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-17T17:27:16.057Z"
+  },
+  {
+    "slug": "anthropic-surpreende-ao-publicar-projeto-de-linguagem-chamado-rattle-no-github",
+    "titulo": "Anthropic surpreende ao publicar projeto de linguagem chamado 'Rattle' no GitHub",
+    "resumo": "Repositório da Anthropic chama atenção da comunidade de desenvolvedores e gera especulação sobre os planos da empresa fora do campo dos modelos de IA.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/anthropic-surpreende-ao-publicar-projeto-de-linguagem-chamado-rattle-no-github/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/anthropic-surpreende-ao-publicar-projeto-de-linguagem-chamado-rattle-no-github/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/anthropic-surpreende-ao-publicar-projeto-de-linguagem-chamado-rattle-no-github/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-18T17:05:45.595Z"
+  },
+  {
+    "slug": "google-anuncia-gemini-helium-nova-versao-da-sua-familia-de-modelos-de-ia",
+    "titulo": "Google anuncia Gemini Helium, nova versão da sua família de modelos de IA",
+    "resumo": "O Google apresentou o Gemini Helium, mais um passo na evolução da sua linha de modelos de inteligência artificial. Entenda o que o anúncio indica sobre os próximos planos da empresa.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/google-anuncia-gemini-helium-nova-versao-da-sua-familia-de-modelos-de-ia/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/google-anuncia-gemini-helium-nova-versao-da-sua-familia-de-modelos-de-ia/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/google-anuncia-gemini-helium-nova-versao-da-sua-familia-de-modelos-de-ia/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-18T17:05:45.708Z"
+  },
+  {
+    "slug": "google-aparece-listando-modelo-gemini-helium-em-documentacao-na-nuvem",
+    "titulo": "Google aparece listando modelo 'Gemini Helium' em documentação na nuvem",
+    "resumo": "Página oficial do Google Cloud revela referência a um modelo chamado 'Helium' dentro da família Gemini, levantando especulação sobre uma nova versão ainda não anunciada oficialmente.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/google-aparece-listando-modelo-gemini-helium-em-documentacao-na-nuvem/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/google-aparece-listando-modelo-gemini-helium-em-documentacao-na-nuvem/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/google-aparece-listando-modelo-gemini-helium-em-documentacao-na-nuvem/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-18T17:05:45.813Z"
   }
 ]
