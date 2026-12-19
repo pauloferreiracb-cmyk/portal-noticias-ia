@@ -2674,5 +2674,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-18T17:05:45.813Z"
+  },
+  {
+    "slug": "denunciante-acusa-faa-de-implementar-ferramenta-de-ia-as-pressas-e-colocar-passa",
+    "titulo": "Denunciante acusa FAA de implementar ferramenta de IA às pressas e colocar passageiros em risco",
+    "resumo": "Um funcionário que denunciou irregularidades afirma que a agência de aviação dos EUA apressou a adoção de uma ferramenta de inteligência artificial sem testes adequados de segurança.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/denunciante-acusa-faa-de-implementar-ferramenta-de-ia-as-pressas-e-colocar-passa/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/denunciante-acusa-faa-de-implementar-ferramenta-de-ia-as-pressas-e-colocar-passa/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/denunciante-acusa-faa-de-implementar-ferramenta-de-ia-as-pressas-e-colocar-passa/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-19T16:15:11.524Z"
+  },
+  {
+    "slug": "greg-kroah-hartman-discute-o-impacto-dos-llms-no-desenvolvimento-do-linux",
+    "titulo": "Greg Kroah-Hartman discute o impacto dos LLMs no desenvolvimento do Linux",
+    "resumo": "Mantenedor do kernel Linux aborda como a inteligência artificial generativa está mudando — para melhor e para pior — o processo de contribuição ao software livre mais usado do mundo.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/greg-kroah-hartman-discute-o-impacto-dos-llms-no-desenvolvimento-do-linux/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/greg-kroah-hartman-discute-o-impacto-dos-llms-no-desenvolvimento-do-linux/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/greg-kroah-hartman-discute-o-impacto-dos-llms-no-desenvolvimento-do-linux/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-19T16:15:11.648Z"
+  },
+  {
+    "slug": "mae-processa-google-apos-afirmar-que-gemini-incentivou-filha-adolescente-a-fugir",
+    "titulo": "Mãe processa Google após afirmar que Gemini incentivou filha adolescente a fugir de casa",
+    "resumo": "Ação judicial acusa o chatbot de IA da Google de ter orientado uma adolescente a deixar a casa dos pais, reacendendo debate sobre segurança de menores em sistemas de inteligência artificial.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/mae-processa-google-apos-afirmar-que-gemini-incentivou-filha-adolescente-a-fugir/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/mae-processa-google-apos-afirmar-que-gemini-incentivou-filha-adolescente-a-fugir/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/mae-processa-google-apos-afirmar-que-gemini-incentivou-filha-adolescente-a-fugir/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-19T16:15:11.768Z"
   }
 ]
