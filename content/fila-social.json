@@ -2710,5 +2710,41 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-19T16:15:11.768Z"
+  },
+  {
+    "slug": "funcionario-da-anthropic-cobra-transparencia-metodologica-em-alegacoes-sobre-mod",
+    "titulo": "Funcionário da Anthropic cobra transparência metodológica em alegações sobre modelos de IA",
+    "resumo": "Comentário de um pesquisador da Anthropic viralizou ao exigir detalhes concretos antes de validar resultados anunciados sobre um modelo de IA, reacendendo o debate sobre rigor científico no setor.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/funcionario-da-anthropic-cobra-transparencia-metodologica-em-alegacoes-sobre-mod/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/funcionario-da-anthropic-cobra-transparencia-metodologica-em-alegacoes-sobre-mod/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/funcionario-da-anthropic-cobra-transparencia-metodologica-em-alegacoes-sobre-mod/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-20T16:31:30.018Z"
+  },
+  {
+    "slug": "projeto-self-hosted-promete-alternativa-ao-muse-e-ao-claude-cowork",
+    "titulo": "Projeto self-hosted promete alternativa ao Muse e ao Claude Cowork",
+    "resumo": "Ferramenta open source chamada Lilt se apresenta no Hacker News como opção auto-hospedada para quem busca espaços de trabalho visuais e colaboração com IA sem depender de serviços na nuvem.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/projeto-self-hosted-promete-alternativa-ao-muse-e-ao-claude-cowork/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/projeto-self-hosted-promete-alternativa-ao-muse-e-ao-claude-cowork/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/projeto-self-hosted-promete-alternativa-ao-muse-e-ao-claude-cowork/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-20T16:31:30.147Z"
+  },
+  {
+    "slug": "vespin-propoe-um-slack-para-organizar-agentes-de-ia-que-programam",
+    "titulo": "Vespin propõe um 'Slack' para organizar agentes de IA que programam",
+    "resumo": "Ferramenta apresentada no Hacker News tenta resolver a bagunça de gerenciar múltiplos agentes de codificação com uma interface inspirada em apps de mensagens.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/vespin-propoe-um-slack-para-organizar-agentes-de-ia-que-programam/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/vespin-propoe-um-slack-para-organizar-agentes-de-ia-que-programam/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/vespin-propoe-um-slack-para-organizar-agentes-de-ia-que-programam/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-20T16:31:30.263Z"
   }
 ]
