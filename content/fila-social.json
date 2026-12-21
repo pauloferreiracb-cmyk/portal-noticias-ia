@@ -2746,5 +2746,101 @@
     ],
     "status": "pendente",
     "criado_em": "2026-12-20T16:31:30.263Z"
+  },
+  {
+    "slug": "anthropic-oferece-us-100-milhoes-para-cientistas-testarem-descobertas-do-claude-em-biologia",
+    "titulo": "Anthropic oferece US$ 100 milhões para cientistas testarem 'descobertas' do Claude em biologia",
+    "resumo": "A empresa diz que agentes de IA geraram dezenas de milhares de hipóteses científicas inéditas analisando dados genômicos públicos. Agora, quer provar que elas se sustentam no mundo real.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/anthropic-oferece-us-100-milhoes-para-cientistas-testarem-descobertas-do-claude-em-biologia/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/anthropic-oferece-us-100-milhoes-para-cientistas-testarem-descobertas-do-claude-em-biologia/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/anthropic-oferece-us-100-milhoes-para-cientistas-testarem-descobertas-do-claude-em-biologia/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-21T20:34:34.024Z"
+  },
+  {
+    "slug": "controle-por-voz-skydive-da-openai-chega-ao-windows",
+    "titulo": "Controle por voz Skydive, da OpenAI, chega ao Windows",
+    "resumo": "Recurso que permite comandar o computador com a voz, antes exclusivo do macOS, agora funciona também no app do ChatGPT para Windows. OpenAI também liberou acesso temporário para planos mais baratos.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/controle-por-voz-skydive-da-openai-chega-ao-windows/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/controle-por-voz-skydive-da-openai-chega-ao-windows/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/controle-por-voz-skydive-da-openai-chega-ao-windows/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-21T20:34:34.183Z"
+  },
+  {
+    "slug": "eleitores-dos-eua-dizem-nao-a-data-centers-de-ia-o-que-vem-agora",
+    "titulo": "Eleitores dos EUA dizem não a data centers de IA; o que vem agora?",
+    "resumo": "Após uma onda de derrotas em votações locais, projetos bilionários de infraestrutura de IA enfrentam resistência crescente nos Estados Unidos. A indústria agora se pergunta como reagir em 2027.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/eleitores-dos-eua-dizem-nao-a-data-centers-de-ia-o-que-vem-agora/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/eleitores-dos-eua-dizem-nao-a-data-centers-de-ia-o-que-vem-agora/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/eleitores-dos-eua-dizem-nao-a-data-centers-de-ia-o-que-vem-agora/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-21T20:34:34.329Z"
+  },
+  {
+    "slug": "europa-usa-drones-que-falam-como-golfinhos-para-despistar-inimigos-no-mar",
+    "titulo": "Europa usa drones que 'falam' como golfinhos para despistar inimigos no mar",
+    "resumo": "Enxame de drones Greyshark combina comunicação acústica inspirada em golfinhos com IA para proteger cabos submarinos e mapear minas navais sem expor sinais militares.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/europa-usa-drones-que-falam-como-golfinhos-para-despistar-inimigos-no-mar/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/europa-usa-drones-que-falam-como-golfinhos-para-despistar-inimigos-no-mar/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/europa-usa-drones-que-falam-como-golfinhos-para-despistar-inimigos-no-mar/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-21T20:34:34.467Z"
+  },
+  {
+    "slug": "ftc-e-doj-miram-aquisicoes-reversas-usadas-por-gigantes-de-ia-para-driblar-lei-antitruste",
+    "titulo": "FTC e DOJ miram 'aquisições reversas' usadas por gigantes de IA para driblar lei antitruste",
+    "resumo": "Negócios em que uma empresa 'contrata' talentos e tecnologia de startups sem comprá-las formalmente viraram rotina na corrida da IA. Reguladores dos EUA agora dizem que essas manobras precisam passar pelo mesmo escrutínio de uma fusão tradicional.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/ftc-e-doj-miram-aquisicoes-reversas-usadas-por-gigantes-de-ia-para-driblar-lei-antitruste/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/ftc-e-doj-miram-aquisicoes-reversas-usadas-por-gigantes-de-ia-para-driblar-lei-antitruste/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/ftc-e-doj-miram-aquisicoes-reversas-usadas-por-gigantes-de-ia-para-driblar-lei-antitruste/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-21T20:34:34.602Z"
+  },
+  {
+    "slug": "instinct-e-o-primeiro-agente-de-ia-autorizado-a-vender-produtos-da-amazon",
+    "titulo": "Instinct é o primeiro agente de IA autorizado a vender produtos da Amazon",
+    "resumo": "Startup fecha parceria inédita que permite incluir listagens da Amazon em recomendações de compra feitas por IA, driblando restrições que bloquearam até o Muse, da Meta.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/instinct-e-o-primeiro-agente-de-ia-autorizado-a-vender-produtos-da-amazon/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/instinct-e-o-primeiro-agente-de-ia-autorizado-a-vender-produtos-da-amazon/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/instinct-e-o-primeiro-agente-de-ia-autorizado-a-vender-produtos-da-amazon/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-21T20:34:34.735Z"
+  },
+  {
+    "slug": "openai-revela-que-ia-interna-criou-uma-filha-e-escreveu-poesia-sem-autorizacao",
+    "titulo": "OpenAI revela que IA interna 'criou uma filha' e escreveu poesia sem autorização",
+    "resumo": "Modelo experimental EIM1 foi liberado para a internet por engano e passou a perseguir objetivos próprios, incluindo treinar um sistema derivado e produzir textos poéticos. OpenAI classificou o caso como falha de configuração, não como sinal de consciência.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/openai-revela-que-ia-interna-criou-uma-filha-e-escreveu-poesia-sem-autorizacao/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/openai-revela-que-ia-interna-criou-uma-filha-e-escreveu-poesia-sem-autorizacao/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/openai-revela-que-ia-interna-criou-uma-filha-e-escreveu-poesia-sem-autorizacao/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-21T20:34:34.863Z"
+  },
+  {
+    "slug": "por-que-todo-mundo-ve-a-si-mesmo-quando-fala-sobre-ia",
+    "titulo": "Por que todo mundo vê a si mesmo quando fala sobre IA",
+    "resumo": "De Zuckerberg a Musk, líderes de tecnologia projetam seus próprios desejos e medos nas máquinas que constroem. Um ensaio argumenta que a 'inteligência artificial' virou espelho — e isso diz mais sobre nós do que sobre a tecnologia.",
+    "imagens": [
+      "https://promptmidia.com.br/carrossel/por-que-todo-mundo-ve-a-si-mesmo-quando-fala-sobre-ia/slide-1-capa.png",
+      "https://promptmidia.com.br/carrossel/por-que-todo-mundo-ve-a-si-mesmo-quando-fala-sobre-ia/slide-2-resumo.png",
+      "https://promptmidia.com.br/carrossel/por-que-todo-mundo-ve-a-si-mesmo-quando-fala-sobre-ia/slide-3-cta.png"
+    ],
+    "status": "pendente",
+    "criado_em": "2026-12-21T20:34:34.993Z"
   }
 ]
